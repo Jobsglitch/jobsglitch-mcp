@@ -16,7 +16,7 @@
       "headers": [
         {
           "name": "Authorization",
-          "description": "Optional. Bearer followed by your free API key from https://jobsglitch.com/developer, for no daily cap and 50 jobs a call",
+          "description": "Optional. Bearer followed by your API key from https://jobsglitch.com/developer (sign in to create one). Without a key: a small preview of 5 jobs a call, 50 calls a day",
           "isRequired": false,
           "isSecret": true
         }
@@ -28,7 +28,7 @@
       "headers": [
         {
           "name": "Authorization",
-          "description": "Optional. Bearer followed by your free API key from https://jobsglitch.com/developer",
+          "description": "Optional. Bearer followed by your API key from https://jobsglitch.com/developer (sign in to create one). Without a key: a small preview of 5 jobs a call, 50 calls a day",
           "isRequired": false,
           "isSecret": true
         }
